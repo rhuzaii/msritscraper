@@ -1,0 +1,4 @@
+selenium==4.21.0
+webdriver-manager==4.0.1
+cryptography==42.0.7
+python-dotenv==1.0.1

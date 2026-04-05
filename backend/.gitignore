@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE/project settings
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# Docker artifacts
+*.log
+*.pid
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build/packaging
+*.egg-info/
+dist/
+build/
